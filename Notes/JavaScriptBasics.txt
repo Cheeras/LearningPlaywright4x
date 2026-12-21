@@ -225,6 +225,37 @@ Pizza hut
 some thing similary
 
 we will be using only npm in this case is every body clear right
+=====================================================================
+Day 2- 
+=================
+How JavaScript Engine works
+===============================
+A JavaScript engine is program that reads,interprets, and exeuctes JavaScript code.
+Here's a complete breakdown of how it works step by step
 
-
-
+JavaScript --> Parser --> AST(Abstract Syntax Tree)
+                                    |
+                                    |
+                    Separates the code based on types and Structure
+                    Ex: variables,functions...
+                                    |
+                                    |                 Binary Code
+                               Interpreter(Ignition) ---------------->----------
+                                    |                                 |        |
+                                    |                                 |        |
+                                Profier                               |        |
+                                    |                                 |        |
+                                    |                                 |        |
+                                Monitors code and                     |        |
+                                pushes repeated                       |        |
+                                code to compiler                      |        |
+                                    |                                 |        |
+                                    |                                 |  CPU   |
+                                Copiler(TurboFan)                     |        |
+                                    |                                 |        |
+                                    |                                 |        |
+                                Converts code to                      |        | 
+                                Optimized machine code                |        | 
+                                    |                                 |        | 
+                                    |         Binary Code             |        | 
+                                Optimizing Code --------------------->|________|

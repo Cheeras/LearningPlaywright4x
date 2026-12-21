@@ -17,6 +17,7 @@ A hands-on learning repository for Playwright — a modern end-to-end testing fr
 ## Project Structure
 
 - `chapter_01_Basics/` — Basic concepts and setup
+  - `01_Helloworld.js` — First Node.js hello world script
 - `chapter_02_JavaScript/` — JavaScript fundamentals
-- `Notes/` — Study notes and reference material
+- `Notes/` — Study notes, reference material, and visual aids
 - `Task/` — Practice tasks and exercises
