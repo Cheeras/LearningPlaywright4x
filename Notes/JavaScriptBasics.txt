@@ -1,0 +1,230 @@
+Date:21th Dec 2026
+==================
+JavaScript Basics
+    What is JavaScript
+    How JavaScript Engine works
+    How does the V8 Engine works?
+    Setup Antigravity/VS Code
+    Github Account Creation
+    GHCP(Github copilot) and CommandCode Setup
+
+Order of Learning
+JavaScript
+TypeScript
+Playwright(with TypeScript)
+=============================================
+Q)What is JavaScript?
+Ans)
+To understand core concept you need to understand concept of websites
+websites are built with three types of technologies
+    HTML - Structure/Content
+    CSS - Styling/Apperance
+    JavaScript - Behavior/Interactivity
+
+Where it runs: Originally designed to run in web browsers, JavaScript now also run on servers(Via Node.js),
+Mobile apps, desktop applications, and even IOT devices
+Core features: It supports object-oriented,functional and even-driven programming
+style. It's dynamically typed, meaning you don't need to declare variable type explicitly.
+The DOM: JavaScript can manipulate the Documunet Object Model(DOM), allowing it to dynamically change a websites
+content, Structure and styling in real time without reloading
+Asynchronous programming: It supports Asynchronous operations through callbacks,Promises, and 'async/await',
+making it efficient for tasks like API calls and file handling
+Ecosystem: It has a massive ecosystem of libraries and frameworks such as React,Angular,Vue.js(frontend) and
+Express,Next.js(backend), supported by the npm package manager
+Universl adoption: JavaScript is the most widely used programming language in the world, supported by all modern
+browsers and backed by a huge developer community
+========================
+
+Java vs JavaScript
+
+Java language has relation ship with JavaScript
+JavaScript was developed by Brendan Eich, he is alive
+He is owner of Brave browser
+He is also owner of Mozilla Corporation, Mozilla is company who actually created JavaScript
+browser Firefox is another project or applications developed by the Mozilla Corporation
+
+Java int a = 10; //here i am 100% confident value of a is integer
+//Java is very strict language, he is like mother
+JavaScript let a =10 // here i have no idea 
+after some time some body can change a = "shankar"
+//analogy to understand
+//JavaScript is nauthy student
+//JavaScript is called like your aunty even if you make mistake no worries
+//JavaScript is not very strict language they break it own rules Microsoft guys are 
+//created a language where you need to write properly and they made JavaScript little better
+
+TypeScript let a:number =10 
+JavaScript let a = 10
+
+JavaScript vs TypeScript
+
+in JavaScript 
+let a = 10 
+In simple terms =
+
+TypeScript = JavaScript + Rules
+
+Refer the image JSvsTSAnlogy.png and HTML-CSS-JS.png
+================================================
+
+The Most imported Interview Question
+====================================
+Is JavaScript Compiled or Interpreted language?
+
+The Most importent to understand this 
+To under this you need to go back to image 
+==============
+Explain the difference between Compile time Interpreted language
+
+Java,JavaScript and Python are both compiled and Interpreted language
+
+JavaScript: Compile-Time & Runtime ?
+
+JavaScript is primarily a Runtime(Interpreted) language Traditionally, JavaScript code 
+is executed line by line at runtime by the browser's JS Engine
+
+Simple Terms - JavaScript is runtime language that uses JIT-compilation internally for 
+performace
+Refer the image for JS-Interpretaion-Compilation.png file
+========================================================
+How JS code internally convert there is something called V8 Engine
+
+
+first of all google has created engine called V8
+https://v8.dev/ - this is engine - you can imagine super simple websites
+V8 is google opensourc engine high performace engine written in c++
+
+Google, Micorsoft Edge are using the Same V8 Engine provided by Google
+Mozilla Firefox has created separate JSEngine called SpiderMonkey
+AppleSafari has created JSengine called Nitro(JavaScriptCore)
+Opera,Brave,Sumsung Internet,Node.js(runtime),Deno(runtime) are using V8 engine
+Bun(runtime) uses JavaScriptCore from Oven Technologies - which is not exist now a days
+InternetExplorere(legacy) has created JSengine called Chakra - Microsoft
+
+
+JS code ---> V8 Engine ---> Machine Code(Computer understand) (010101)
+(console.log("Hi")
+
+First of all we need to under V8 engine
+
+what is Node.js 
+
+JavaScript was only availabel in browser initially but there was guy in 2009  Ryan Dahl American SE, he 
+though i will create open source library and closed platform and run time environment that allows you to 
+run JavaScript code outside of web browser primarily on servers
+
+He created environment rather than running the V8 engine inside the browser pull out the V8 Engine
+Node Js is application that extent the V8 engine
+Now this V8 Engine can run on any kind of Machine through Node.js
+
+Key Features of Node Js:
+=======================
+
+Sever-Side JS: Allows JavaScript to run on servers, not just browser
+V8 Engine: Uses Google's fast V8 engine for high performace
+Non-Blocking I/O: Handles mutliple requests asynchronously without waiting
+Single-Threaded: Uses a single thread with an event loop for concurrency
+Even-driven: Responds to events(requests,fiel reads) efficiently
+NPM(Node package manager): World's largest ecosystem of open source libraries
+Cross-Platform: Runs on Windows,macOS and Linux
+
+======================
+1.Install the Node JS
+
+https://nodejs.org/en/download
+
+===================
+
+
+To Write the code
+================
+1.Normal Dev Env - Notepad(no extra functionality),Notepad++,Sublime 2
+2.Advance - IDE
+    VS code
+    Jetstorm, WebStorm
+    Eclipse
+    JetBrains
+    IntelliJ
+3.ADE(Agentic Development environment)
+    VS Code with GHCP 
+    VS Code with Command Code - Only in personal laptop only(https://commandcode.ai/billing)
+    Cursor
+    Windsurf
+    KIRO IDE
+4.Advance ADE(Complete)
+    Claude Code
+    Codex
+    Antigravity
+    Gemini Studio
+
+
+2. Install Visual Studio Code(VS Code) IDE (Integrated Devlopment environment)
+
+https://code.visualstudio.com/
+
+==========================
+
+Common UseCase of Node JS
+===========================
+Web Servers & API(REST,Graph QL)
+Real-Time Apps(Chat apps,Live notifications)
+Microservices Architecture
+Command-Line Tools(CLI apps)
+Streaming Applications(Video/Audio)
+IOT(Internet of Things)
+
+
+Popular frameworks Built on NodeJS
+===================================
+Express.js - Minimal web server frameworks
+Next.js - Full stack React frameworks
+Nest.js - Enterprise-grade backend apps
+Fastify - High-performace web frameworks
+Socket.io - Real-time communication
+
+There are 1000 libraries or frameworks are created with help of NodeJS
+
+========================================================
+
+NODE JS in simple terms
+======================
+Node.js = JavaScript + V8 Engine + Server-side Capabilities, enabling full-stack development using a single language
+what full stack means - both front and back end 
+here the advantage of  node js we can use both frontend and backend to develop applications
+
+What ever the libraries are created stored under NPM (node package manager)
+
+All the libraries which are available people are started uploading in npm repository
+https://www.npmjs.com/package/playwright
+
+you will fine Playwright library
+sir i want to use excel file, Excel library is available
+sir i want to connect mysql, 
+sir i want to use browserbash 
+
+it is very similar to maven repository
+do you remember mvnrepository it is similar
+I hope you understand
+
+
+npm was litte slow facebook was created yarnpkg.com
+
+https://yarnpkg.com/
+
+yarn was not good they create bun
+https://bun.com/ (bun package manager)
+
+npm was created pnpm create
+yarn were created
+bun were create
+
+similar like pizza
+
+dominos
+Pizza hut
+some thing similary
+
+we will be using only npm in this case is every body clear right
+
+
+

@@ -1,0 +1,13 @@
+Setup JavaScript:
+================
+1.If you use an office laptop with Visual Studio with GHCP, you can use that but do not commit 
+any in thing in company repository(Strictly not allowed)
+2.If you have a personal laptop with VS code with GHCP then you will not have GHCP premium.if possible
+if it is your personal laptop you can buy command code 1 $ plan is possible
+3.If somebody wants to use free versoin, sir i don't have money VS Code will be more than enough
+4.If somebody is ultra-rich, they can use VS Cod with Claude code | Gemin | Codex
+5.Install node.js if possible
+6.Guy Please remember please cancle the subscription of your command code other wise 
+it will auto renewal every month
+7.Create your folder of LearningPlaywrigh4X and Create 2 folders in it also
+
