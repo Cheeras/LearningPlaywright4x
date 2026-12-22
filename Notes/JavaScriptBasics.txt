@@ -419,3 +419,18 @@ efficient
 
 Step 8: Machine Code Execution:
 The final optimized code is executed directly by the CPU. This gives the best performance at runtime
+========================================
+How to exeucte the Javascript in terminal 
+node .\chapter_01_Basics\01_Helloworld.js
+using 
+1. Navigate to respective folder where .js file present
+2. node .\01_Helloworld.js 
+node .\chapter_01_Basics\01_Helloworld.js
+3. Click on enter it will execute the 01_Helloworld.js file
+and print the output in terminal 
+What is BinaryCode?
+Binary code is nothing but 010101, switch off or switch on which is actually understood by the real machine 
+or chips
+=====================================================
+
+How does a V8 Engine works?
