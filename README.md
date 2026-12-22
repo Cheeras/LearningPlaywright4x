@@ -18,6 +18,7 @@ A hands-on learning repository for Playwright — a modern end-to-end testing fr
 
 - `chapter_01_Basics/` — Basic concepts and setup
   - `01_Helloworld.js` — First Node.js hello world script
+  - `02_let_concept.js` — JavaScript `let` variable and function examples
 - `chapter_02_JavaScript/` — JavaScript fundamentals
 - `Notes/` — Study notes, reference material, and visual aids
 - `Task/` — Practice tasks and exercises

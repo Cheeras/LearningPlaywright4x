@@ -226,8 +226,8 @@ some thing similary
 
 we will be using only npm in this case is every body clear right
 =====================================================================
-Day 2- 
-=================
+Day 2- 21-12-2026-Monday
+=======================
 How JavaScript Engine works
 ===============================
 A JavaScript engine is program that reads,interprets, and exeuctes JavaScript code.
@@ -259,3 +259,163 @@ JavaScript --> Parser --> AST(Abstract Syntax Tree)
                                     |                                 |        | 
                                     |         Binary Code             |        | 
                                 Optimizing Code --------------------->|________|
+
+Note: Make sure that every one download the Code Runner Extension:
+
+let x = 10;
+
+Step-by-Step Breakdown:
+The engine first break 
+
+let - token
+x - token
+= - token
+10 - token
+
+You have to bring samosa 
+
+this is how you will under stand right these are also called tokens or chunks
+
+Step-By-Step Break Down:
+=======================
+Then engine first breaks the row code into small meaningful chunks called tokens
+
+Step 1. Lexical Analysis | Tokenizing
+Example: let x =10;
+Token --> [let][x][=][10][;]
+
+Step 2. Parsing( Syntax Analysis):
+      This represents the grammatical Structure of the code
+
+   program
+   |
+   |
+   Vaiable Declaratoin
+   /\
+  /  \
+  Identifier Literal
+  (x) (10)
+
+  Every token that you see divide by type
+   _____________________________________
+  | Token      |   Type                 |
+  |____________|________________________|
+  |  let       |      Keyword           |
+  |  a         |      Identifier        |
+  |  =         |      operator          |
+  |  10        |      number Literal    |
+  |  ;         |      punctuation       |
+  |  console   |      Identifier        |
+  |  .         |      punctuation       |
+  |  log       |      Identifier        |
+  |  (         |      punctuation       |
+  |  a         |      Identifier        |
+  |  )         |      punctuation       |
+  |____________|________________________|   
+
+  evey token is assigned to respective type 
+  let is Keyword
+  a is Identifier
+  = is operator
+  let is reserved word in JavaScript
+  like how mobile phone is called mobile phone
+  that means that mean classification is happening for every thing in JavaScript
+
+  when this will be created it will crate some thing called AST Abstract Syntax Tree 
+  you find lot websites
+  https://astexplorer.net/
+
+  When this is done step4 will happening
+  We are not doing it who is doing it JS engine
+
+  Step 3. Create AST(Abstract Syntax Tree)
+  The Tokens are converted into structured tree representating the logic
+  Simplified AST example:
+  
+  program
+    |_______ Variable Declaration (let)
+    |           |_____Identifier: A
+    |           |_____ Literal: 10
+    |
+    |_______ Expression Statement
+                |____ CallExpression: Console.log
+                        |___ Identifier: a
+
+  Step 4. Interpreter(Ignition) Converts AST to Bytecode
+  Ignition creates lightweight bytecode from AST and starts executing immediately
+
+  Bytecode might look like:
+
+  LdaSmi [10]    // Load immediate small integer 10
+  Star <x>       // Store into variable A
+  LdaGlobal console
+  LdaNamedProperty log
+  Lda <x>        // Load value of A
+  CallProperty1  // Call log with 1 argument
+
+  Step 5.Execution( Runtime with Callstack)
+
+  The Call Stack executes bytecode line-by-line
+   ________________________________________________
+  |     Step  |         Action                     |
+  |___________|____________________________________|   
+  |    1      | Allocate memory for a              | 
+  |    2      | Store value 10 in memory           | 
+  |    3      | Evaluate console.log(a)            |  
+  |    4      | Fetch value 10 from memory         | 
+  |    5      | Send value to console output       | 
+  |    6      | Print 10 in terminal/browser       |
+  |           |  console                           | 
+  |___________|____________________________________|                                     
+   Output 
+   10
+
+   ===============================================
+  Step 6: Profiler + JIT Optimization
+  
+    Since this code is very small and not repeated, the Profiler sees no benefit, so TurboFan(JIT Compiler) 
+    does NOT Optimized
+
+    If we had a loop with 1000 of executions, V8 would compile that part into machine code
+
+    Hot Code = The Code which needs Optimization(In case of Complex Code)
+    Complex can be for loop executing  1000 time or 
+    for loop inside for loop 
+    executing 100 Playwright testcases with very long functionality 
+    reading mutliple files from the speicific location 
+
+    These are some example of complex login
+
+    In case of the complex logic V8 engine performs need Code Optimization the optimzed code is called 
+    the Hot code
+
+    let a =10;
+    console.log(a);
+
+    is the above code is hot code ?? no 
+
+    for( let a=0; a< 10000;a++){
+    console.log(a);
+    print();
+}
+
+function print(){
+    console.log("Hello")
+} 
+
+Is the above code is hotcode yes - because it is executing 10K times for loop and printing the print function
+which needs Optimization called Hot Code
+
+Hot Code = Code which require Optimization
+Cold Code = Code which does not require Optimization
+
+What is Turbo Fan/Compiler - Compiler Converts or Optimized Code of HotCode into ByteCode
+
+Turbo Fan synonym of Compiler
+ 
+Step 7: Garbase Collector:
+Automatically frees memory by removing unused or unreachable objects. Prevent memory leaks and keeps performance
+efficient
+
+Step 8: Machine Code Execution:
+The final optimized code is executed directly by the CPU. This gives the best performance at runtime
