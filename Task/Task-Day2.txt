@@ -1,0 +1,10 @@
+Task for Day 2
+===============
+Push the code of helloworld into your own Github repository
+
+You need to create repository with the name of Learningplaywright4x. 
+Add the chapter number 00 or chapter number 01 
+In the chapter number 01 you need to add a file name of 01_helloworld.js.
+Write simple hello-world and push the code using the GitHub simple command code or 
+Github copilot
+
