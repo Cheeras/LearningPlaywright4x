@@ -438,3 +438,120 @@ How does a V8 Engine works?
 How to create a personal token for git push?
 https://github.com/settings/tokens
 
+=========================
+11th July 2026 - class1
+============================
+Today Date: 28-12-2026
+========================
+
+Agenda for Today
+
+JavaScript Basics
+
+1.Keywords
+2.Identifiers
+3.Literals
+4.Operators
+
+Keywords are reserved words in JS unlike in any programing langauage
+which means these reserved words are not used for variable creation or any identifier creation
+
+======================================================================
+|Category                  Keywords                                  |   
+|====================================================================|
+|Control Flow              if,else,switch,case,default,for,while,    |
+|                           do,break,continue,return,throw,try,catch |
+|                           finally                                  |                                   
+|                                                                    |
+|Variable Declaration       var,let, const                           |
+|                                                                    |
+|Function & Classes         function,class,constructor,extends,super |
+|                           static,get,set,async,await,yield         |
+|                                                                    |
+|Object & Operators         this,new,delete,in,instanceof, typeof    |
+|                           void                                     |
+|                                                                    |
+|Modules(ES6+)              import,export,from, as                   |
+|                                                                    |
+|Other reserved             with, debugger, enum                     |
+|                                                                    |
+|Strict Mode Reserved       implement,interface,package,private,     |
+|                           protected,public                         |
+|                                                                    |      
+|Future Reserved            abstract,boolean,byte,char,double,finally|
+|                           float,goto,int,long,native,short,        |
+|                           synchronized,throws,transient,volatile   |
+|____________________________________________________________________|
+
+these can not be used for variable creation or class name or interface name or any other identifier
+
+let x=10;
+
+here in this case
+let  is Keyword
+x is identifier or variable name
+= is operator
+10 is literal or variable value
+
+Identifier:
+
+identifier is the name given to the variable. It's a variable name
+Identifier has certain rules that you need to follow
+
+let x=10;
+
+her x is called identifier or variable name
+
+Rules that you have to follow for the idenfier:
+
+=======================================================
+Operator:
+=======================================================
+= is the one type of operator .Operator work with the operands to perform a particular task.
+This time, the normal equal to operator is just used to assign the literal value to identifier
+in the above example = is operator 
+
+this is assignment operator
+right hand value assigned to left hand value
+
+===========================
+Variable 
+Variable is something which will store some value, it is like a container which can store some value,
+variables are used so that we can change their value later
+
+you can create variable with the name of var 
+
+var v = 10;
+
+v - identifier - variable name
+= operator
+var - Keyword
+; - end of the statement or line terminator (it is optional but advisable to add)
+
+===================
+
+There is other way to create variable in JS
+
+const c = 10;
+const PI = 3.14;
+PI = 4.12 not possible 
+
+const is other type of variable creation in JS but once you created and assigned value we can not change 
+the value. It has fixed value in this case
+================================================
+what is difference between Var vs Let vs const
+===============================================
+
+
+
+===============================================
+Rule for Identifier for the JavaScript
+===============================================
+
+Must begin with letter(a-z A-Z), underscore(_), or dollar sign ($)
+subsequent characters may also include digits(0-9)
+cannot start with a digits
+cannot be a reserved word
+are case sentitive
+May contain unicode letters and unicode escape sequence
+cannot contain spaces, hyphes, or special characters(expect _ and $)

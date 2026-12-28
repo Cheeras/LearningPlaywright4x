@@ -28,8 +28,12 @@ Playwright setup and test examples will be added as the learning progresses.
   - `01_Helloworld.js` — First Node.js hello world script
   - `02_let_concept.js` — JavaScript `let` variable and function examples
 - `chapter_02_JavaScript/` — JavaScript fundamentals
+- `chapter_03_Identifier/` — JavaScript identifiers, naming rules, and conventions
+  - `03_Identifier_rules.js` — Identifier rules (allowed characters, case sensitivity)
+  - `04_Identifier_Rules_Part2.js` — Naming conventions (camelCase, PascalCase, snake_case, etc.)
 - `Notes/` — Study notes, reference material, and visual aids
   - `SourceCode_ByteCode_BinaryCode_IQ.md` — Source code vs bytecode vs binary code
+  - `02_Keyword_Notes.md` — Complete JavaScript keywords reference with comparison table
 - `Task/` — Practice tasks and exercises
 
 ## Concept Explanation Prompt
@@ -45,4 +49,12 @@ Rules:
 - Structure: short definition, comparison table where useful, a concrete example (use code from this repo if relevant), a simple text flow diagram, and "Interview one-liners".
 - Keep it concise and accurate; verify technical details by running commands if possible.
 - After saving, reply with the saved file path and a brief summary.
+```
+
+## Table-Driven Comparison Prompt
+
+Use this prompt when you want a concept broken down into a structured table view with clear comparison columns, an example walkthrough, and a pipeline diagram:
+
+```text
+Explain [YOUR CONCEPT] in a table view with clear comparison columns. Use a simple code/file example to walk through each layer. Save it as a .md file inside the Notes folder. Follow the same visual style of SourceCode_ByteCode_BinaryCode_IQ.md — breakdown table, example walkthrough, pipeline diagram.
 ```
