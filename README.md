@@ -33,6 +33,7 @@ Playwright setup and test examples will be added as the learning progresses.
   - `04_Identifier_Rules_Part2.js` — Naming conventions (camelCase, PascalCase, snake_case, etc.)
 - `Notes/` — Study notes, reference material, and visual aids
   - `SourceCode_ByteCode_BinaryCode_IQ.md` — Source code vs bytecode vs binary code
+  - `01_Identifier_Rules.md` — JavaScript identifier rules, naming conventions, and best practices
   - `02_Keyword_Notes.md` — Complete JavaScript keywords reference with comparison table
   - `Commands_Windows.md` — VS Code keyboard shortcuts and CLI commands for Windows
   - `Commands_Mac.md` — VS Code keyboard shortcuts and CLI commands for Mac

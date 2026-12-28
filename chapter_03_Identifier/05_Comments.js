@@ -12,3 +12,7 @@
 //keyboard short cut to comment line in windows it is ctr+/ 
 //in case of Mac it is Cmd + /
 
+
+//For detailed commands for bot windows and mac please refer the 
+//notes under Notes/Commands_Mac.md and Notes/Commands_Windows.md file
+

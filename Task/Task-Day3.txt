@@ -1,0 +1,5 @@
+Task for Day 3
+===============
+1.Research about the concept of identifier,literals 
+2.Research about the concept of Null vs undefined
+3.Try to perform do, at lead 1-2 qa battle today - https://qabattle.com/app/dashboard
