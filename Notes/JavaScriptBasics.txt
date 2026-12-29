@@ -671,5 +671,68 @@ Assignment Operators
     let x = 10;
     x =30;
 
+========================
+//Comparision operator(will always result in boolean, true or false)
+
+//Comparision operators are 3 types =, == and ===
+
+// = this is simple assignment operator
+// what is double == and tripple === equals
+
+//Before comparision operator is 
+
+// = -> assignment operator
+// == -> this is loose comparision ( only content checking but not data type will not check)
+// === - > strict comparision ( both content and data types will check both left and right hand side)
+
+// Dominois =  Pizz hut
+// === - Strict - comparision 
+
+// < , > , >=, <= 
+
+console.log(3>4);
+console.log(3<4);
+console.log(4>=4);// OR Gate  4 > 4 or 4 == 4 
 
 
+OR Gate
+_______________________
+| Input      | Output  |
+|____________|_________|
+|  A     B     F       | 
+|  0     0     0       | 
+|  1     0     1       | 
+|  0     1     1       | 
+|  1     1     1       | 
+|______________________|
+
+
+AND Gate
+_______________________
+| Input      | Output  |
+|____________|_________|
+|  A     B     F       | 
+|  0     0     0       | 
+|  1     0     0       | 
+|  0     1     0       | 
+|  1     1     1       | 
+|______________________|
+
+
+3. Comparision Operators
+
+5 == "5"  //true (loose equality - compares value only)
+5 === "5"  //true (strict equality - compares value and data type)
+5 != "5"//flase
+5 !== "5"//true
+
+5 > 3 //true
+5 < 3 //false
+5>=5 // true
+5<=4 //false
+
+
+===================
+The core difference
+=== Strict equality - check both value AND Datatype.No conversion
+==(loose equality) = checks value only, after converting both sides to the samy type

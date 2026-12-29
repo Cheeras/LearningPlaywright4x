@@ -21,3 +21,13 @@ console.log( a % b );
 console.log(13 % 7);
 
 console.log(100 % 2);
+
+console.log(101 % 2);
+
+//n % 2 == 1 - odd number, n % 3 ==0,even
+
+//Exponential **, power 2^3 = 8
+
+console.log(2 **3);
+console.log(3**2);
+
