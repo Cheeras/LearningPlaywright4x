@@ -555,3 +555,121 @@ cannot be a reserved word
 are case sentitive
 May contain unicode letters and unicode escape sequence
 cannot contain spaces, hyphes, or special characters(expect _ and $)
+
+==============================
+29-12-2026- Tuesday
+=========================
+How to create a variable in JavaScript?
+
+There are 3 ways to create varible in JavaScript
+1.var
+2.let
+3.const
+
+There is concept of Hoisting and TDZ before that i want to cover Operator and functions
+
+To under the concept of Hoisint and TDZ we need to understand operators and functions
+
+First of all let me give simple idea what is var,let and const 
+
+var is old way to create a variable when JS was originially designed or OG way to create JS 
+variable but it has problem with this 
+
+it is function-scoped, can be redeclared, can be reassigned,and get hoisted to the top of its scope with 
+an inital value of undefined
+
+To understand these we need to understand following
+
+Function
+Hoisting
+TDZ(Teperial Dead Zone)
+
+yes wait we will discuss this after operator
+
+Just understand you can create variable using var 
+
+var v =10;
+var browser = "chrome"
+browser = "edge" //reassignment is possible in case of var
+
+=================================================
+let -> the modern way for changing values
+
+let is block-scoped (lives only inside {}), can be reassigned, but cannot be redeclared in the Same
+scope. It is hoisted but not initialized, so accessing it before declaration throws a ReferenceError
+
+Block scoped
+hoisted
+
+let x = 10;
+
+let retryCount=0;
+retryCount = retryCount + 1;
+
+const --> for values that should not change
+const pi = 3.14
+pi = 5; no not allowed
+
+=========
+var/let/const
+
+to understand about these first we need to understand Operators/functions and TDZ
+
+Operator 
+
+let x = 10;
+let is Keyword
+x is identifier
+= operator
+10 is literal or variable value
+
+===============================
+Data Type - Primitive data type - which can not be broken further
+===============================
+__________________________________________________________________________
+| Data Type               Description                    Example         |
+|________________________________________________________________________|
+| string                  Text                           "Hello"         |  
+|                                                                        |  
+| Number                  Integers and decimals           10.3.14        |                                                                     
+|                                                                        |  
+| BigInt                  Very large integers      123456789001234567890n|  
+|                                                                        |  
+| boolean                 true or flase                    true          |  
+|                                                                        |  
+| undefined               Variable declared but                          |
+|                         not assigned                     let x;        |  
+| Null                    Intentional empty value       let y = null;    |      
+|                                                                        |  
+| Symbol                  Unique identifier             Symbol("id")     |  
+|                                                                        |   
+|                                                                        |  
+|________________________________________________________________________|  
+
+character is not supported in Javascript 
+in JS everything is string only 
+
+String - collection of characters(h,e,l,l,o)
+
+
+Non Premitive
+Reference once - Arrays, Functions and Objects, our main target to cover premitive data type
+
+Lets get started with Operator
+========================
+Operator and Functions:
+=======================
+Operator :
+    let result = 5+3;
+    here = assignment operator 
+        + is addition operator 
+        5 and 3 are called as operands 5 is called operand1 and 3 is called operand2
+
+Assignment Operators
+    =
+    to assign the right hand side value to the left side
+    let x = 10;
+    x =30;
+
+
+
