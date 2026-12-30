@@ -31,13 +31,42 @@ Playwright setup and test examples will be added as the learning progresses.
 - `chapter_03_Identifier/` — JavaScript identifiers, naming rules, and conventions
   - `03_Identifier_rules.js` — Identifier rules (allowed characters, case sensitivity)
   - `04_Identifier_Rules_Part2.js` — Naming conventions (camelCase, PascalCase, snake_case, etc.)
+- `chapter_04_Literal/` — JavaScript literals and data types
+  - `07_Literal.js` — String literals and template literals
+  - `08_null_undefined.js` — Null vs undefined comparison
+  - `09_Null_IQ.js` — Null interview questions
+  - `10_Literal.js` — Literal concepts and examples
+  - `11_Number.js` — Number literals and methods
+  - `12_Number_Part2.js` — Number methods continued
+- `chapter_05_Operator/` — JavaScript operators
+  - `13_DataType.js` — Data type detection
+  - `14_Assignment_Operator.js` — Assignment operators (=, +=, -=, etc.)
+  - `15_Arithmetic_Operator.js` — Arithmetic operators (+, -, *, /, %, **)
+  - `16_Comparision_Operator.js` — Comparison operators (==, ===, !=, !==, >, <, etc.)
+  - `17_Logical_Operator.js` — Logical operators (&&, ||, !)
+  - `18_Confusing_Comparision.js` — Tricky comparison cases
+  - `19_Confusing_Comparision_Part2.js` — More tricky comparison cases
+  - `20_Questions.js` — Operator practice questions
+  - `21_String_Operator.js` — String concatenation operator
+  - `22_Ternary_Op.js` — Ternary operator basics
+  - `23_IQ.js` to `27_IQ5.js` — Interview questions on operators
+  - `28_Nested_Ternary_Op.js` — Nested ternary operator (discount, ticket pricing)
+  - `29_Nested_Ternary_Op_Part2.js` — Nested ternary (ATM, grade, experience level)
+  - `30_IQ_NestedTernary.js` — HTTP status code categorization with nested ternary
+  - `31_IQ_NestedTernary_Part2.js` — Temperature feel categorization with nested ternary
+  - `32_Type_Of_Operator.js` — `typeof` operator and its quirks
 - `Notes/` — Study notes, reference material, and visual aids
   - `SourceCode_ByteCode_BinaryCode_IQ.md` — Source code vs bytecode vs binary code
   - `01_Identifier_Rules.md` — JavaScript identifier rules, naming conventions, and best practices
   - `02_Keyword_Notes.md` — Complete JavaScript keywords reference with comparison table
   - `Commands_Windows.md` — VS Code keyboard shortcuts and CLI commands for Windows
   - `Commands_Mac.md` — VS Code keyboard shortcuts and CLI commands for Mac
+  - `JavaScriptBasics.txt` — Comprehensive JavaScript fundamentals notes
 - `Task/` — Practice tasks and exercises
+  - `Task-Day1.txt` — Day 1 tasks (Hello World, user input, table printing)
+  - `Task-Day2.txt` — Day 2 tasks
+  - `Task-Day3.txt` — Day 3 tasks
+  - `Task-Day4.txt` — Day 4 tasks (Hello World, user input, table print)
 
 ## Concept Explanation Prompt
 

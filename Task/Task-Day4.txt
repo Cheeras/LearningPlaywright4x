@@ -1,0 +1,3 @@
+1. Hello World program in JavaScript
+2.How to take input from users
+3.Table Print using Sytem.out.printf()

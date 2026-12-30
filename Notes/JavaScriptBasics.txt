@@ -770,3 +770,30 @@ console.log(is_shankar_eligile_Vote);
 //Ternary Operator Syntax
 
 //condition ? value(if true): value(if false)
+
+
+//multiple conditions
+let temp = 35;
+let feel = (temp >=40)? "Very Hot":
+                (temp>=30)?"Hot":
+                    (temp>=20)?"Warm":
+                        (temp>=10)?"Cool":"Cold";
+console.log("7. Temparature:",temp,"| Feel:",feel);
+//Temparature: 35 | Feel: Hot
+============================
+//Type of Operator
+//typeof operator
+
+===============================
+
+Bitwise Operators:
+==================
+these operators are mostly used in electronics, if you have remembered. Anyone from 
+electronics and communication
+
+5 & 1 // 1 (AND)
+5 | 1 // 5 (OR)
+5 ^ 1 // 4(XOR)
+~5 // -6 (NOT)
+5<<1 //10 (left shift)
+5 >> 1 //2 right shift
