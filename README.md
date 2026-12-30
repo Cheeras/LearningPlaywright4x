@@ -24,49 +24,107 @@ Playwright setup and test examples will be added as the learning progresses.
 
 ## Project Structure
 
-- `chapter_01_Basics/` — Basic concepts and setup
-  - `01_Helloworld.js` — First Node.js hello world script
-  - `02_let_concept.js` — JavaScript `let` variable and function examples
-- `chapter_02_JavaScript/` — JavaScript fundamentals
-- `chapter_03_Identifier/` — JavaScript identifiers, naming rules, and conventions
-  - `03_Identifier_rules.js` — Identifier rules (allowed characters, case sensitivity)
-  - `04_Identifier_Rules_Part2.js` — Naming conventions (camelCase, PascalCase, snake_case, etc.)
-- `chapter_04_Literal/` — JavaScript literals and data types
-  - `07_Literal.js` — String literals and template literals
-  - `08_null_undefined.js` — Null vs undefined comparison
-  - `09_Null_IQ.js` — Null interview questions
-  - `10_Literal.js` — Literal concepts and examples
-  - `11_Number.js` — Number literals and methods
-  - `12_Number_Part2.js` — Number methods continued
-- `chapter_05_Operator/` — JavaScript operators
-  - `13_DataType.js` — Data type detection
-  - `14_Assignment_Operator.js` — Assignment operators (=, +=, -=, etc.)
-  - `15_Arithmetic_Operator.js` — Arithmetic operators (+, -, *, /, %, **)
-  - `16_Comparision_Operator.js` — Comparison operators (==, ===, !=, !==, >, <, etc.)
-  - `17_Logical_Operator.js` — Logical operators (&&, ||, !)
-  - `18_Confusing_Comparision.js` — Tricky comparison cases
-  - `19_Confusing_Comparision_Part2.js` — More tricky comparison cases
-  - `20_Questions.js` — Operator practice questions
-  - `21_String_Operator.js` — String concatenation operator
-  - `22_Ternary_Op.js` — Ternary operator basics
-  - `23_IQ.js` to `27_IQ5.js` — Interview questions on operators
-  - `28_Nested_Ternary_Op.js` — Nested ternary operator (discount, ticket pricing)
-  - `29_Nested_Ternary_Op_Part2.js` — Nested ternary (ATM, grade, experience level)
-  - `30_IQ_NestedTernary.js` — HTTP status code categorization with nested ternary
-  - `31_IQ_NestedTernary_Part2.js` — Temperature feel categorization with nested ternary
-  - `32_Type_Of_Operator.js` — `typeof` operator and its quirks
-- `Notes/` — Study notes, reference material, and visual aids
-  - `SourceCode_ByteCode_BinaryCode_IQ.md` — Source code vs bytecode vs binary code
-  - `01_Identifier_Rules.md` — JavaScript identifier rules, naming conventions, and best practices
-  - `02_Keyword_Notes.md` — Complete JavaScript keywords reference with comparison table
-  - `Commands_Windows.md` — VS Code keyboard shortcuts and CLI commands for Windows
-  - `Commands_Mac.md` — VS Code keyboard shortcuts and CLI commands for Mac
-  - `JavaScriptBasics.txt` — Comprehensive JavaScript fundamentals notes
-- `Task/` — Practice tasks and exercises
-  - `Task-Day1.txt` — Day 1 tasks (Hello World, user input, table printing)
-  - `Task-Day2.txt` — Day 2 tasks
-  - `Task-Day3.txt` — Day 3 tasks
-  - `Task-Day4.txt` — Day 4 tasks (Hello World, user input, table print)
+### Root
+
+- `README.md` — This file (project overview, structure, and quick-start guide)
+
+### `chapter_01_Basics/` — Basic concepts and setup
+
+| File | Description |
+|---|---|
+| `01_Helloworld.js` | First Node.js hello world script |
+| `02_let_concept.js` | JavaScript `let` variable and function examples |
+
+### `chapter_02_JavaScript/` — JavaScript fundamentals (placeholder, coming soon)
+
+- `.gitkeep` — Placeholder file to preserve the folder in Git
+
+### `chapter_03_Identifier/` — JavaScript identifiers, naming rules, and conventions
+
+| File | Description |
+|---|---|
+| `03_Identifier_rules.js` | Identifier rules (allowed characters, case sensitivity) |
+| `04_Identifier_Rules_Part2.js` | Naming conventions (camelCase, PascalCase, snake_case, etc.) |
+| `05_Comments.js` | Comment syntax and best practices in JavaScript |
+| `06_Identifier_IQ.js` | Interview questions on identifiers |
+
+### `chapter_04_Literal/` — JavaScript literals and data types
+
+| File | Description |
+|---|---|
+| `07_Literal.js` | String literals and template literals |
+| `08_null_undefined.js` | Null vs undefined comparison |
+| `09_Null_IQ.js` | Null interview questions |
+| `10_Literal.js` | Literal concepts and examples |
+| `11_Number.js` | Number literals and methods |
+| `12_Number_Part2.js` | Number methods continued |
+
+### `chapter_05_Operator/` — JavaScript operators
+
+| File | Description |
+|---|---|
+| `13_DataType.js` | Data type detection |
+| `14_Assignment_Operator.js` | Assignment operators (=, +=, -=, etc.) |
+| `15_Arithmetic_Operator.js` | Arithmetic operators (+, -, *, /, %, **) |
+| `16_Comparision_Operator.js` | Comparison operators (==, ===, !=, !==, >, <, etc.) |
+| `17_Logical_Operator.js` | Logical operators (&&, \|\|, !) |
+| `18_Confusing_Comparision.js` | Tricky comparison cases |
+| `19_Confusing_Comparision_Part2.js` | More tricky comparison cases |
+| `20_Questions.js` | Operator practice questions |
+| `21_String_Operator.js` | String concatenation operator |
+| `22_Ternary_Op.js` | Ternary operator basics |
+| `23_IQ.js` to `27_IQ5.js` | Interview questions on operators |
+| `28_Nested_Ternary_Op.js` | Nested ternary operator (discount, ticket pricing) |
+| `29_Nested_Ternary_Op_Part2.js` | Nested ternary (ATM, grade, experience level) |
+| `30_IQ_NestedTernary.js` | HTTP status code categorization with nested ternary |
+| `31_IQ_NestedTernary_Part2.js` | Temperature feel categorization with nested ternary |
+| `32_Type_Of_Operator.js` | `typeof` operator and its quirks |
+| `Datatypes_In_JavaScript.png` | Visual chart of JavaScript data types |
+| `Operators_Int_String_using_let.png` | Visual guide to operators with `let` |
+
+### `Notes/` — Study notes, reference material, and visual aids
+
+| File | Description |
+|---|---|
+| `01_Identifier_Rules.md` | JavaScript identifier rules, naming conventions, and best practices |
+| `02_Keyword_Notes.md` | Complete JavaScript keywords reference with comparison table |
+| `Commands_Windows.md` | VS Code keyboard shortcuts and CLI commands for Windows |
+| `Commands_Mac.md` | VS Code keyboard shortcuts and CLI commands for Mac |
+| `JavaScriptBasics.txt` | Comprehensive JavaScript fundamentals notes |
+| `JavaScriptBasic.md` | JavaScript basics in Markdown format |
+| `JavascriptNotes.md` | Additional JavaScript notes and concepts |
+| `SourceCode_ByteCode_BinaryCode_IQ.md` | Source code vs bytecode vs binary code |
+| `TrainerNotes.docx` | Trainer's reference document |
+
+#### Visual Aids
+
+| File | Description |
+|---|---|
+| `01-JavaScript-Websites.png` | Websites that use JavaScript |
+| `02-JS-Interepretaion-Compilation.png` | Interpretation vs compilation in JS |
+| `03-InterpretationvsCompilation.png` | Interpretation vs compilation comparison |
+| `04-HTML-CSS-JS.png` | HTML, CSS, JS relationship diagram |
+| `05-V8Engine.png` | V8 Engine architecture overview |
+| `06-V8EngineUnderstand.png` | How the V8 engine works |
+| `07-JSvsTSAnlogy.png` | JavaScript vs TypeScript analogy |
+| `08-NonBlockingIO.png` | Non-blocking I/O concept diagram |
+| `ASTTree.png` | Abstract Syntax Tree visualization |
+| `JS-V8-engine works.jpg` | V8 engine workings illustration |
+
+### `Task/` — Practice tasks and exercises
+
+| File | Description |
+|---|---|
+| `Task-Day1.txt` | Day 1 tasks (Hello World, user input, table printing) |
+| `Task-Day2.txt` | Day 2 tasks |
+| `Task-Day3.txt` | Day 3 tasks |
+| `Task-Day4.txt` | Day 4 tasks (Hello World, user input, table print) |
+
+### `.commandcode/` — Editor configuration
+
+| File | Description |
+|---|---|
+| `taste/taste.md` | Editor taste configuration (empty) |
 
 ## Concept Explanation Prompt
 
