@@ -736,3 +736,37 @@ _______________________
 The core difference
 === Strict equality - check both value AND Datatype.No conversion
 ==(loose equality) = checks value only, after converting both sides to the samy type
+=======================
+Operators - Part 2
+=====================================
+Date - 30-12-2026
+=================
+String Operator
+let s = "Hi,";
+console.log(typeof s);
+s +="Dev";
+console.log(s);
+
+//String concatenation
+console.log("Hello"+"World");
+
+console.log("HELLO","Shankar");//console.log takes multiple arguments with camma separated 
+//that means we can pass like 
+
+console.log(1,2,3,4,5,"Hello",true);
+
+
+Ternary Operator
+================
+// Ternary Operator (Conditional Operator)
+
+// condition? either this or either that
+
+let age = 20;
+let is_shankar_eligile_Vote = age > 21 ? "Eligile":"Not Eligible"
+
+console.log(is_shankar_eligile_Vote);
+
+//Ternary Operator Syntax
+
+//condition ? value(if true): value(if false)
