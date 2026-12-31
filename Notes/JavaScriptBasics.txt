@@ -797,3 +797,80 @@ electronics and communication
 ~5 // -6 (NOT)
 5<<1 //10 (left shift)
 5 >> 1 //2 right shift
+=======================
+Day5 - 31-Dec-2026
+=================================
+Increment and Decrement Operators
+=================================
+Quick Recap of last class what we have converted
+
+1. Assignment Operator (=)
+2. Logical Operator 
+    logical AND (&&)
+    logical OR (||)
+    logical NOT (!)
+    Nullish Coalescing(??)
+    Returns the right side only if the left side is null
+    or undefined 
+    Example 
+    null ?? "Guest" → "Guest"
+
+3. Arithematic Operator
+    addition(+)
+    subraction(-)
+    muliplication(*)
+    division(/)
+    Modules(%)
+4. Comparision Operator
+    == loose equals
+    === strict equals
+    != Loose Not equals
+    !== strict not equals
+    > Greater than
+    < less than
+    >= Greater than or equals
+    <= less than or equals
+5. String concatenation
+6. typeof operator
+7. bitwise operators
+8. Ternary operator
+    example : condition ? excute this if condition true : execute this if condition false
+9. Increment and Decrement Operator 
+
+    - if-else,switch,user input, loops, arrays, functions, TDZ and Hoisting
+    TDZ and hoisting are topics logically we need to cover after functions
+
+=================================
+Increment and Decrement Operator:
+=================================
+
+We have 4 types here
+    Pre Increment
+    Post Increment
+    Pre Decrement
+    Post Decrement
+
+Increment:
+    pre increment --> ++a
+    post increment --> a++
+Decrement:
+    pre decrement --> --A
+    post decrement --> a--
+
+Let us understand the Pre Increment and decrement first then we will go for exmples to solve it
+
+______________________________________________________________________________________________________
+|    Form1      Name                          What it does                what the expression returns |
+|_____________________________________________________________________________________________________|
+|                                                                                                     |  
+|   ++x        Pre-Increment                Increment first                 The New value             |  
+|                                                                                                     |  
+|   x++        Post-Increment               First assign the value          The Old Value             |  
+|                                           after that increment value                                |  
+|                                                                                                     |   
+|   --x        Pre-Decrement                Decrement first and then        The new Value             |  
+|                                           assign the value                                          |  
+|                                                                                                     |  
+|   x--        Post-Decreemtn               First assign the value                                    |          
+|                                           after that decrement value      The Old value             |  
+|_____________________________________________________________________________________________________|  
