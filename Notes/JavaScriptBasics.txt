@@ -873,4 +873,20 @@ ________________________________________________________________________________
 |                                                                                                     |  
 |   x--        Post-Decreemtn               First assign the value                                    |          
 |                                           after that decrement value      The Old value             |  
-|_____________________________________________________________________________________________________|  
+|_____________________________________________________________________________________________________|
+
+
+Statement:
+
+if and else
+    The if/else statement in JavaScript's most fundamentals decision-making Tools
+    It executes a block of code if a condition evaluates to true, and optionally runs a different
+    block if the condition is false
+    You can chain multiple conditions using else if
+    if(condition) {
+        //runs if the condition is true
+    }else if(another condition){
+        //run if another condition is true
+    }else {
+        //run if ALL conditions are false
+    }

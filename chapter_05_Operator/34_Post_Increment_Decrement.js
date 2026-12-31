@@ -7,3 +7,4 @@ let y = x++; // This is post increment operator
 
 console.log(x);//11
 console.log(y);//10
+
