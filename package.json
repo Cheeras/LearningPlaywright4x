@@ -1,0 +1,24 @@
+{
+  "name": "learningplaywright4x",
+  "version": "1.0.0",
+  "description": "A hands-on learning repository for Playwright — a modern end-to-end testing framework for web applications.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cheeras/LearningPlaywright4x.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Cheeras/LearningPlaywright4x/issues"
+  },
+  "homepage": "https://github.com/Cheeras/LearningPlaywright4x#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
