@@ -890,3 +890,48 @@ if and else
     }else {
         //run if ALL conditions are false
     }
+========================
+01-01-2027- Friday
+====================
+Switch Case Statement in JavaScript
+==================================
+The Switch Statement evaluates an expression once and then compares it against multiple case values
+
+expression --> case1,case2,case3,......,default
+
+When ever a match is found, the code for that case will run
+It is cleaner that long if/else if chains when comparing a SINGLE value against many options.
+Swithc uses strict comparision(===)
+
+Q) What is the difference between if(x==5) and if(x===5) in testing ?
+== for loose comparision only value checking no data type checking
+=== for strict comparision both value and typechecking
+
+Switch will always uses Strict comparision
+
+Syntax:
+
+switch(expression){
+    case value1:
+        //block of code
+        break; // IMPORTANT: stops fall-through
+    case value2:
+        //block of code
+        break;
+    default:
+        // runs if no case matches(Optional)
+}
+
+Q) What happens if you forget the break statement?
+Ans) The code "falls through" and executes ALL subsequent cases untill it hits break or the switch ends1
+This is the #1 switch bug. Always include break unless fall-through is Intentional(and add a //fall-through comment)
+
+Concepts Covered:
+================
+switch(expression) - evaluates expression once, then matches against each case
+case matching - comparision is strict (===) no type coercion
+break - exits the switch, with out it execution falls through to the next case.
+Grouped Cases - stacking cases labels with no boby in between shares one block of code.
+switch(true) - idiom for range/boolean checks(each case becomes a condition)
+Duplicate case values - legal syntactically the first match wins, the rest are dead code
+Block scoping in cases - let / const inside a case needs braces { } if reused acrross classes
