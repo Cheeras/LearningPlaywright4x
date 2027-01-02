@@ -935,3 +935,171 @@ Grouped Cases - stacking cases labels with no boby in between shares one block o
 switch(true) - idiom for range/boolean checks(each case becomes a condition)
 Duplicate case values - legal syntactically the first match wins, the rest are dead code
 Block scoping in cases - let / const inside a case needs braces { } if reused acrross classes
+===========================
+02-Jan-2027
+===========================
+Java Script - Loops(for loop, while loop and do while loop)
+
+Loop basically means a task that you want to do multiple times, or a simple task that you want to have 
+repeated in
+
+Which loop should I use?
+When to use which loop?
+for loop?
+1.when you know the number of iterations upfront we will go for loop
+2.when you need to process the fixed number of records
+
+1. We know how many times the code needs to execute.
+2. We need to iterate through an array.
+3. We need to process a fixed number of records.
+4. We need to execute repetitive operations with a counter.
+5. We need predictable iterations.
+
+Note:
+Use for loop when you know how many times to iterate
+
+Example 1:
+When you what to print numbers for 1 to 10 
+you know number of iterations upfront you will use for loop in this case
+
+Real time examples:
+
+One more real time example In a Banking application 
+I want to print the last five transction of your account 
+we will use for loop 
+
+In a e-commerce applicaiton find total price of items present in the cart 
+here we know the count of items in the cart then we will use for loop in this case
+
+When to use while loop?
+=======================
+you keep checking 'is it done yet?' and stop the moment it is. you don't know the in advance how many
+checks it will takes
+
+while(!done){
+
+}
+
+use when iteration depends on a condition not a count
+
+Example:
+Condition Driven - while
+
+do -while loop
+===================
+Knock FIRST 
+then check if answered
+
+The Knock happens at least once no matter what 
+Classic for retry logic
+
+do {....}while(condition)
+
+Use when the action must run at least once before the condtion is checked
+
+Run-at-least-once --> do... while loop
+
+===========================================================
+In Case of JavaScript we have multiple variants of for loop
+1.for(I,C,U)
+I - initialization
+C - condition
+U - updation
+
+syntax of the for loop
+
+for(let i=0;i<10;i++){
+    
+}
+===================================================
+Big sister of while loop
+
+do while loop
+
+retrying a flaky action at least once
+will always execute at least one time
+================================
+
+For loop variants in Java Script
+
+for 
+
+for of , for in , Foreach - they will come when we use the arrays
+
+we can have for loop with in for loop or nested for loop 
+
+================================
+Interview Questions
+================================
+**Q1. [Easy]** Which loop is guaranteed to execute its body **at least once**, even when its condition is initially false?
+
+- A) `for` 
+- B) `while` 
+- C) `do…while` 
+- D) All three
+
+Ans: do While loop
+
+======================
+**Q2. [Easy]** What is the output?
+
+```js
+for (let i = 0; i < 3; i++) {
+  console.log(i);
+}
+```
+- A) 0 1 2
+- B) 1 2 3
+- C) 0 1 2 3
+- D) 1 2
+
+Ans) a
+
+=============================
+**Q3. [Easy]** What is the output?
+
+```js
+let i = 0;
+while (i < 5) {
+  i++;
+}
+console.log(i);
+```
+- A) 4
+- B) 5
+- C) 0
+- D) Infinite loop
+Ans) B
+=====================================================
+**Q4. [Easy]** What is the output?
+
+```js
+let i = 10;
+do {
+  console.log(i);
+} while (i < 5);
+```
+- **A) Prints 10**
+- B) Prints nothing
+- C) Prints 10 five times
+- D) infinite loop
+
+Ans) a
+
+===================================
+**Q5. [Easy]** What is the output?
+
+```js
+let count = 0;
+for (let i = 5; i < 5; i++) {
+  count++;
+}
+console.log(count);
+```
+- A) 0
+- B) 5
+- C) 1
+- D) Infinite loop
+Ans) a
+
+
